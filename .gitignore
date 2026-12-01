@@ -1,0 +1,10 @@
+*.bin
+*.rom
+*.img
+*.aml
+*.o
+*.EFI
+*.efi
+*.zip
+__pycache__/
+GMUXLOG*.TXT
