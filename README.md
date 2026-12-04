@@ -7,8 +7,7 @@ Firmware fixes for **native UEFI Windows boot (not legacy BIOS/CSM)** on 2011 15
 > MacBook Pro 15-inch and 17-inch models. It routes the internal display
 > to the integrated GPU while retaining an LPC interface for backlight
 > brightness control. The repository includes source code and a compiled
-> JEDEC file. See its hardware-validation notes for tested configurations;
-> Windows compatibility with these EFI patches has not been established.
+> JEDEC file. 
 
 ## The problem
 
