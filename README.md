@@ -2,6 +2,14 @@
 
 Firmware fixes for **native UEFI Windows boot (not legacy BIOS/CSM)** on 2011 15-inch and 17-inch MacBook Pro models with Intel HD Graphics 3000 and a **reprogrammed Apple gMux retaining backlight-brightness control**. **Not for physical gMux removal/bypass modifications.**
 
+> **Related project:** [gmux-xp2-lpc](https://github.com/protocold/gmux-xp2-lpc)
+> provides an open-source Lattice XP2 gMux configuration for the 2011
+> MacBook Pro 15-inch and 17-inch models. It routes the internal display
+> to the integrated GPU while retaining an LPC interface for backlight
+> brightness control. The repository includes source code and a compiled
+> JEDEC file. See its hardware-validation notes for tested configurations;
+> Windows compatibility with these EFI patches has not been established.
+
 ## The problem
 
 With the AMD discrete GPU disabled and the LCD routed to Intel HD 3000, Windows displays normally using Microsoft Basic Display Adapter, but the screen turns black (backlight still on) when the Intel graphics driver loads.
