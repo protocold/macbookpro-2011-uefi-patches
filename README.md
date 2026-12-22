@@ -9,6 +9,17 @@ Firmware fixes for **native UEFI Windows boot (not legacy BIOS/CSM)** on 2011 15
 > brightness control. The repository includes source code and a compiled
 > JEDEC file. 
 
+## Support my work
+
+If these firmware patches save you time or help bring a 2011 MacBook Pro
+back to life, consider buying me a coffee. Your support helps me keep
+experimenting with legacy Apple hardware and sharing the results.
+
+**[Buy me a coffee via PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=hotdealforever%40gmail.com&item_name=Support+macbookpro-2011-uefi-patches&currency_code=USD)**
+
+You can also send support directly to my PayPal email:
+`hotdealforever@gmail.com`. Contributions are entirely optional.
+
 ## The problem
 
 With the AMD discrete GPU disabled and the LCD routed to Intel HD 3000, Windows displays normally using Microsoft Basic Display Adapter, but the screen turns black (backlight still on) when the Intel graphics driver loads.
